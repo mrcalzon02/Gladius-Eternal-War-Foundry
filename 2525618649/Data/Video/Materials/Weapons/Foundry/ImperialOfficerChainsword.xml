@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<material>
+  <textures>
+    <texture name="Units/Foundry/ImperialOfficerDiffuse" />
+    <texture name="Units/Foundry/ImperialOfficerNormal" />
+    <texture name="Units/Foundry/ImperialOfficerSIC" />
+    <texture name="ShadowMapColor" />
+  </textures>
+</material>

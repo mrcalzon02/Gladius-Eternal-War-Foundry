@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <unit>
 	<model>
-		<unit mesh="Units/Orks/OrkBoy"
-				material="Units/Orks/OrkBoy3"
+		<unit mesh="Units/Foundry/SquigHunter"
+				material="Units/Foundry/SquigHunter"
 				idleAnimation="Units/Orks/OrkBoyIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"

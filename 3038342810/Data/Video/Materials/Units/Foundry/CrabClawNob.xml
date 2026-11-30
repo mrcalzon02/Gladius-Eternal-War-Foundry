@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<material>
+  <textures>
+    <texture name="Units/Foundry/CrabClawNobDiffuse" />
+    <texture name="Units/Foundry/CrabClawNobNormal" />
+    <texture name="Units/Foundry/CrabClawNobSIC" />
+    <texture name="ShadowMapColor" />
+  </textures>
+</material>

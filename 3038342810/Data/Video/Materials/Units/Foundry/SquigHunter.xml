@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<material>
+  <textures>
+    <texture name="Units/Foundry/SquigHunterDiffuse" />
+    <texture name="Units/Foundry/SquigHunterNormal" />
+    <texture name="Units/Foundry/SquigHunterSIC" />
+    <texture name="ShadowMapColor" />
+  </textures>
+</material>

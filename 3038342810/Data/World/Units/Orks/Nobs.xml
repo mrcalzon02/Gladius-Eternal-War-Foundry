@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <unit>
 	<model>
-		<unit mesh="Units/Orks/OrkBoy"
-				material="Units/Orks/OrkBoy3"
-				idleAnimation="Units/Orks/OrkBoyIdle"
+		<unit mesh="Units/Foundry/CrabClawNob"
+				material="Units/Foundry/CrabClawNob"
+				idleAnimation="Units/Foundry/CrabClawNobIdle"
 				idleAnimationCount="3"
 				idleContinuously="1"
 				normalWeight="0.1"
@@ -24,10 +24,7 @@
 		</weapon>
 		<weapon name="Choppa">
 			<model>
-				<weapon mesh="Weapons/Orks/Choppa"
-						material="Weapons/Orks/ChoppaSlugga2"
-						bone="LeftHand"
-						fireInterval="0.5"/>
+				<weapon/>
 			</model>
 		</weapon>
 		<weapon name="Stikkbomb" slotName="Stikkbomb" enabled="0">
@@ -66,24 +63,24 @@
 	<actions>
 		<attack>
 			<model>
-				<action	animation="Units/Orks/OrkBoyAttack"
+				<action	animation="Units/Foundry/CrabClawNobAttack"
 						beginFire="0.83"
 						endFire="2.0"
-						chargeAnimation="Units/Orks/OrkBoyCharge"
-						chargeBeginFire="0.25"
-						chargeEndFire="1.1"
-						chargeDefenseAnimation="Units/Orks/OrkBoyChargeDefense"
-						chargeDefenseBeginFire="0.25"
-						chargeDefenseEndFire="1.5"
-						meleeAnimation="Units/Orks/OrkBoyMelee"
-						meleeDefenseAnimation="Units/Orks/OrkBoyMeleeDefense"
-						meleeBeginSwing="0.25"
-						meleeEndSwing="1.0"/>
+						chargeAnimation="Units/Foundry/CrabClawNobCharge"
+						chargeBeginFire="1.20833333333"
+						chargeEndFire="1.45833333333"
+						chargeDefenseAnimation="Units/Foundry/CrabClawNobChargeDefense"
+						chargeDefenseBeginFire="1.20833333333"
+						chargeDefenseEndFire="1.45833333333"
+						meleeAnimation="Units/Foundry/CrabClawNobMelee"
+						meleeDefenseAnimation="Units/Foundry/CrabClawNobMeleeDefense"
+						meleeBeginSwing="1.08333333333"
+						meleeEndSwing="1.45833333333"/>
 			</model>
 		</attack>
 		<die>
 			<model>
-				<action animation="Units/Orks/OrkBoyDie"
+				<action animation="Units/Foundry/CrabClawNobDie"
 						animationCount="3"
 						sound="Units/MediumUnarmoredDie"
 						soundCount="4"
@@ -99,7 +96,7 @@
 		</idle>
 		<move>
 			<model>
-				<action animation="Units/Orks/OrkBoyMove"
+				<action animation="Units/Foundry/CrabClawNobMove"
 						sound="Units/Orks/InfantryMove"
 						soundCount="4"/>
 			</model>
@@ -132,7 +129,7 @@
 		<throwGrenade weaponSlotName="Stikkbomb" cooldown="10"
 				requiredUpgrade="Orks/Stikkbomb">
 			<model>
-				<action animation="Units/Orks/OrkBoyGrenade"
+				<action animation="Units/Foundry/CrabClawNobGrenade"
 						beginFire="0.833333333333"/>
 			</model>
 		</throwGrenade>
