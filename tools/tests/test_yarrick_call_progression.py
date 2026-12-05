@@ -86,7 +86,8 @@ class Model:
 class ProgressionTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.data = ROOT / 'assets/yarrick-build/Data'
+        # Test the tracked runtime mod, not an ignored intermediate build.
+        cls.data = ROOT / '2525618649/Data'
         cls.unit = E.parse(cls.data / 'World/Units/AstraMilitarum/CommissarYarrick.xml').getroot()
 
     def model(self, rank, **kw):
